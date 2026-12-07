@@ -695,8 +695,10 @@
     });
   });
 
-  /* ───────────── 9) REVELAÇÕES SUAVES NO SCROLL ───────────── */
+  /* ───────────── 9) REVELAÇÕES SUAVES NO SCROLL & GAVETAS DE DESEMPENHO ───────────── */
   const revealEls = document.querySelectorAll('.reveal');
+  const perfCards = document.querySelector('.perf-cards');
+
   if ('IntersectionObserver' in window) {
     const io = new IntersectionObserver(entries => {
       entries.forEach(en => {
@@ -707,7 +709,20 @@
       });
     }, { threshold: 0.1, rootMargin: '0px 0px -4% 0px' });
     revealEls.forEach(el => io.observe(el));
+
+    if (perfCards) {
+      const drawerIo = new IntersectionObserver(entries => {
+        entries.forEach(en => {
+          if (en.isIntersecting) {
+            en.target.classList.add('drawers-open');
+            drawerIo.unobserve(en.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -4% 0px' });
+      drawerIo.observe(perfCards);
+    }
   } else {
     revealEls.forEach(el => el.classList.add('in'));
+    if (perfCards) perfCards.classList.add('drawers-open');
   }
 })();

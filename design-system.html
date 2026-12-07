@@ -8,66 +8,66 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <style>
-    /* ─── LOCAL FONTS: MALINTON ──────────────────── */
+    /* ─── LOCAL FONTS: URBANIST ──────────────────── */
     @font-face {
-      font-family: 'Malinton';
-      src: url('./malinton/MalintonTrialVersion-Thin.otf') format('opentype');
+      font-family: 'Urbanist';
+      src: url('./fonts/otf/Urbanist-Thin.otf') format('opentype');
       font-weight: 100;
       font-style: normal;
       font-display: swap;
     }
     @font-face {
-      font-family: 'Malinton';
-      src: url('./malinton/MalintonTrialVersion-ExtLt.otf') format('opentype');
+      font-family: 'Urbanist';
+      src: url('./fonts/otf/Urbanist-ExtraLight.otf') format('opentype');
       font-weight: 200;
       font-style: normal;
       font-display: swap;
     }
     @font-face {
-      font-family: 'Malinton';
-      src: url('./malinton/MalintonTrialVersion-Light.otf') format('opentype');
+      font-family: 'Urbanist';
+      src: url('./fonts/otf/Urbanist-Light.otf') format('opentype');
       font-weight: 300;
       font-style: normal;
       font-display: swap;
     }
     @font-face {
-      font-family: 'Malinton';
-      src: url('./malinton/MalintonTrialVersion-Regular.otf') format('opentype');
+      font-family: 'Urbanist';
+      src: url('./fonts/otf/Urbanist-Regular.otf') format('opentype');
       font-weight: 400;
       font-style: normal;
       font-display: swap;
     }
     @font-face {
-      font-family: 'Malinton';
-      src: url('./malinton/MalintonTrialVersion-Medium.otf') format('opentype');
+      font-family: 'Urbanist';
+      src: url('./fonts/otf/Urbanist-Medium.otf') format('opentype');
       font-weight: 500;
       font-style: normal;
       font-display: swap;
     }
     @font-face {
-      font-family: 'Malinton';
-      src: url('./malinton/MalintonTrialVersion-SemiBold.otf') format('opentype');
+      font-family: 'Urbanist';
+      src: url('./fonts/otf/Urbanist-SemiBold.otf') format('opentype');
       font-weight: 600;
       font-style: normal;
       font-display: swap;
     }
     @font-face {
-      font-family: 'Malinton';
-      src: url('./malinton/MalintonTrialVersion-Bold.otf') format('opentype');
+      font-family: 'Urbanist';
+      src: url('./fonts/otf/Urbanist-Bold.otf') format('opentype');
       font-weight: 700;
       font-style: normal;
       font-display: swap;
     }
     @font-face {
-      font-family: 'Malinton';
-      src: url('./malinton/MalintonTrialVersion-ExtBd.otf') format('opentype');
+      font-family: 'Urbanist';
+      src: url('./fonts/otf/Urbanist-ExtraBold.otf') format('opentype');
       font-weight: 800;
       font-style: normal;
       font-display: swap;
     }
     @font-face {
-      font-family: 'Malinton';
-      src: url('./malinton/MalintonTrialVersion-Black.otf') format('opentype');
+      font-family: 'Urbanist';
+      src: url('./fonts/otf/Urbanist-Black.otf') format('opentype');
       font-weight: 900;
       font-style: normal;
       font-display: swap;
@@ -116,7 +116,7 @@
       --color-error:         #DC2626;
 
       /* ── TYPOGRAPHY ── */
-      --font-display:        'Malinton', Georgia, 'Times New Roman', serif;
+      --font-display:        'Urbanist', -apple-system, BlinkMacSystemFont, sans-serif;
       --font-body:           'Poppins', -apple-system, BlinkMacSystemFont, sans-serif;
 
       --text-xs:             11px;
@@ -887,7 +887,7 @@
         <span class="text-gradient-display">System</span> <span class="thin">01</span>
       </h1>
       <p class="hero-sub">
-        Sistema visual construído com base creme quente (#FFF8E6), contraste em Charcoal Black (#1C1C1C), destaque em Golden Yellow (#F5B700) e gradiente metálico (#2A2312 → #FFBE0B). Tipografia em Malinton para headlines e Poppins para leitura e interface.
+        Sistema visual construído com base creme quente (#FFF8E6), contraste em Charcoal Black (#1C1C1C), destaque em Golden Yellow (#F5B700) e gradiente metálico (#2A2312 → #FFBE0B). Tipografia em Urbanist (ExtraBold para headlines) e Poppins para leitura e interface.
       </p>
       <div class="hero-actions">
         <button class="btn-gradient" onclick="document.getElementById('tokens').scrollIntoView({behavior:'smooth'})">
@@ -1123,21 +1123,21 @@
     <div class="section-header">
       <span class="section-index">02</span>
       <h2 class="section-title">Typography</h2>
-      <span class="section-desc">// Malinton (Headlines) · Poppins (Small & Body)</span>
+      <span class="section-desc">// Urbanist ExtraBold (Headlines) · Poppins (Small & Body)</span>
     </div>
 
-    <div class="type-hero">
+    <div class="type-hero" style="font-weight:800;">
       Beleza <span class="text-gradient-display">Editorial</span>
     </div>
     <div style="font-size:12px; color:var(--color-text-muted); margin-bottom:24px;">
-      Display: <strong>'Malinton'</strong> (100 a 900) · Corpo & Microcopy: <strong>'Poppins'</strong> (300 / 400 / 500 / 600 / 700)
+      Display: <strong>'Urbanist'</strong> (100 a 900 — ExtraBold 800 em headlines) · Corpo & Microcopy: <strong>'Poppins'</strong> (300 / 400 / 500 / 600 / 700)
     </div>
 
     <div class="type-pairing-bar">
       <div class="pairing-card">
         <div class="pairing-role">Headlines & Display</div>
-        <div class="pairing-title-display">Malinton — Display Contemporânea</div>
-        <div class="pairing-meta">Usada em H1, H2, H3, números de impacto, citações e logotipos. Suporta gradiente em display.</div>
+        <div class="pairing-title-display" style="font-weight:800;">Urbanist ExtraBold — Display Contemporânea</div>
+        <div class="pairing-meta">Usada em H1, H2, H3 (peso 800 ExtraBold), números de impacto, citações e logotipos.</div>
       </div>
       <div class="pairing-card">
         <div class="pairing-role">Texto Pequeno, UI & Corpo</div>
@@ -1146,10 +1146,10 @@
       </div>
     </div>
 
-    <div class="sub-label">Malinton — Pesos Locais Disponíveis (100 a 900)</div>
+    <div class="sub-label">Urbanist — Pesos Locais Disponíveis (100 a 900)</div>
     <div class="weight-row">
       <div class="weight-chip">
-        <div class="weight-label">200 — ExtLt</div>
+        <div class="weight-label">200 — ExtraLight</div>
         <div style="font-family:var(--font-display); font-weight:200; font-size:24px;">Design Atemporal</div>
       </div>
       <div class="weight-chip">
@@ -1161,8 +1161,8 @@
         <div style="font-family:var(--font-display); font-weight:600; font-size:24px;">Design Atemporal</div>
       </div>
       <div class="weight-chip">
-        <div class="weight-label">700 — Bold</div>
-        <div style="font-family:var(--font-display); font-weight:700; font-size:24px;">Design Atemporal</div>
+        <div class="weight-label">800 — ExtraBold (Headlines)</div>
+        <div style="font-family:var(--font-display); font-weight:800; font-size:24px;">Design Atemporal</div>
       </div>
       <div class="weight-chip">
         <div class="weight-label">900 — Black</div>
@@ -1219,56 +1219,56 @@
       <div class="type-row">
         <span class="type-tag">H3</span>
         <span class="type-px">24px</span>
-        <span class="type-weight">Malinton 500</span>
-        <span style="font-family:var(--font-display); font-size:24px; font-weight:500;">Títulos de cards e blocos editoriais</span>
+        <span class="type-weight">Urbanist 700</span>
+        <span style="font-family:var(--font-display); font-size:24px; font-weight:700;">Títulos de cards e blocos editoriais</span>
       </div>
       <div class="type-row">
         <span class="type-tag">H2</span>
         <span class="type-px">36px</span>
-        <span class="type-weight">Malinton 700</span>
-        <span style="font-family:var(--font-display); font-size:36px; font-weight:700;">Títulos Principais de Seção</span>
+        <span class="type-weight">Urbanist 800</span>
+        <span style="font-family:var(--font-display); font-size:36px; font-weight:800;">Títulos Principais de Seção</span>
       </div>
       <div class="type-row">
         <span class="type-tag">DISPLAY</span>
         <span class="type-px">72px+</span>
-        <span class="type-weight">Malinton 700</span>
-        <span class="text-gradient-display" style="font-size:40px; font-weight:700; line-height:1;">Presença Digital</span>
+        <span class="type-weight">Urbanist 800</span>
+        <span class="text-gradient-display" style="font-size:40px; font-weight:800; line-height:1;">Presença Digital</span>
       </div>
     </div>
 
     <div class="code-wrap">
       <div class="code-header"><span class="code-lang">CSS — TYPOGRAPHY & @FONT-FACE</span><button class="copy-btn" onclick="copyBlock(this)">COPY</button></div>
-      <pre><span class="c">/* Typography — Malinton + Poppins */</span>
+      <pre><span class="c">/* Typography — Urbanist ExtraBold + Poppins */</span>
 @import url(<span class="s">'https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap'</span>);
 
 @font-face {
-  font-family: <span class="s">'Malinton'</span>;
-  src: url(<span class="s">'./malinton/MalintonTrialVersion-ExtLt.otf'</span>) format(<span class="s">'opentype'</span>);
-  font-weight: <span class="v">200</span>; font-style: <span class="v">normal</span>; font-display: <span class="v">swap</span>;
-}
-@font-face {
-  font-family: <span class="s">'Malinton'</span>;
-  src: url(<span class="s">'./malinton/MalintonTrialVersion-Regular.otf'</span>) format(<span class="s">'opentype'</span>);
+  font-family: <span class="s">'Urbanist'</span>;
+  src: url(<span class="s">'./fonts/otf/Urbanist-Regular.otf'</span>) format(<span class="s">'opentype'</span>);
   font-weight: <span class="v">400</span>; font-style: <span class="v">normal</span>; font-display: <span class="v">swap</span>;
 }
 @font-face {
-  font-family: <span class="s">'Malinton'</span>;
-  src: url(<span class="s">'./malinton/MalintonTrialVersion-Medium.otf'</span>) format(<span class="s">'opentype'</span>);
+  font-family: <span class="s">'Urbanist'</span>;
+  src: url(<span class="s">'./fonts/otf/Urbanist-Medium.otf'</span>) format(<span class="s">'opentype'</span>);
   font-weight: <span class="v">500</span>; font-style: <span class="v">normal</span>; font-display: <span class="v">swap</span>;
 }
 @font-face {
-  font-family: <span class="s">'Malinton'</span>;
-  src: url(<span class="s">'./malinton/MalintonTrialVersion-Bold.otf'</span>) format(<span class="s">'opentype'</span>);
+  font-family: <span class="s">'Urbanist'</span>;
+  src: url(<span class="s">'./fonts/otf/Urbanist-SemiBold.otf'</span>) format(<span class="s">'opentype'</span>);
+  font-weight: <span class="v">600</span>; font-style: <span class="v">normal</span>; font-display: <span class="v">swap</span>;
+}
+@font-face {
+  font-family: <span class="s">'Urbanist'</span>;
+  src: url(<span class="s">'./fonts/otf/Urbanist-Bold.otf'</span>) format(<span class="s">'opentype'</span>);
   font-weight: <span class="v">700</span>; font-style: <span class="v">normal</span>; font-display: <span class="v">swap</span>;
 }
 @font-face {
-  font-family: <span class="s">'Malinton'</span>;
-  src: url(<span class="s">'./malinton/MalintonTrialVersion-Black.otf'</span>) format(<span class="s">'opentype'</span>);
-  font-weight: <span class="v">900</span>; font-style: <span class="v">normal</span>; font-display: <span class="v">swap</span>;
+  font-family: <span class="s">'Urbanist'</span>;
+  src: url(<span class="s">'./fonts/otf/Urbanist-ExtraBold.otf'</span>) format(<span class="s">'opentype'</span>);
+  font-weight: <span class="v">800</span>; font-style: <span class="v">normal</span>; font-display: <span class="v">swap</span>;
 }
 
 :root {
-  <span class="k">--font-display</span>: <span class="s">'Malinton'</span>, Georgia, serif;
+  <span class="k">--font-display</span>: <span class="s">'Urbanist'</span>, -apple-system, BlinkMacSystemFont, sans-serif;
   <span class="k">--font-body</span>:    <span class="s">'Poppins'</span>, -apple-system, BlinkMacSystemFont, sans-serif;
 }
 
@@ -1423,7 +1423,7 @@
           <span style="font-size:11px; font-weight:600; letter-spacing:0.08em; text-transform:uppercase; color:var(--color-text-muted);">04 · Editorial</span>
           <div>
             <div class="text-gradient-display" style="font-size:34px; font-weight:700; line-height:1;">Aa</div>
-            <div style="font-size:11px; color:var(--color-text-muted); margin-top:4px;">Malinton + Poppins</div>
+            <div style="font-size:11px; color:var(--color-text-muted); margin-top:4px;">Urbanist ExtraBold + Poppins</div>
           </div>
         </div>
       </div>
@@ -1464,7 +1464,7 @@
             Identidade &amp; Web
           </h3>
           <p style="font-size:13px; color:var(--color-text-muted); line-height:1.65;">
-            Páginas desenhadas sob medida unindo estética editorial em Malinton e clareza de conversão em Poppins.
+            Páginas desenhadas sob medida unindo estética editorial em Urbanist e clareza de conversão em Poppins.
           </p>
         </div>
         <div style="display:flex; justify-content:space-between; align-items:center; padding-top:14px; border-top:1px solid var(--color-border);">
@@ -1541,7 +1541,7 @@
       </div>
       <pre><span class="c">/**
  * Design System — Nayane
- * Display Font: Malinton (100 a 900)
+ * Display Font: Urbanist (100 a 900 — ExtraBold 800 para headlines)
  * Body &amp; Small Font: Poppins (300 / 400 / 500 / 600 / 700)
  * Theme: Cream White (#FFF8E6) + Charcoal Black (#1C1C1C) + Golden Yellow (#F5B700) + Gradient (#2A2312 → #FFBE0B)
  */</span>
@@ -1549,29 +1549,29 @@
 @import url(<span class="s">'https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap'</span>);
 
 @font-face {
-  font-family: <span class="s">'Malinton'</span>;
-  src: url(<span class="s">'./malinton/MalintonTrialVersion-ExtLt.otf'</span>) format(<span class="s">'opentype'</span>);
-  font-weight: <span class="v">200</span>; font-style: <span class="v">normal</span>; font-display: <span class="v">swap</span>;
-}
-@font-face {
-  font-family: <span class="s">'Malinton'</span>;
-  src: url(<span class="s">'./malinton/MalintonTrialVersion-Regular.otf'</span>) format(<span class="s">'opentype'</span>);
+  font-family: <span class="s">'Urbanist'</span>;
+  src: url(<span class="s">'./fonts/otf/Urbanist-Regular.otf'</span>) format(<span class="s">'opentype'</span>);
   font-weight: <span class="v">400</span>; font-style: <span class="v">normal</span>; font-display: <span class="v">swap</span>;
 }
 @font-face {
-  font-family: <span class="s">'Malinton'</span>;
-  src: url(<span class="s">'./malinton/MalintonTrialVersion-Medium.otf'</span>) format(<span class="s">'opentype'</span>);
+  font-family: <span class="s">'Urbanist'</span>;
+  src: url(<span class="s">'./fonts/otf/Urbanist-Medium.otf'</span>) format(<span class="s">'opentype'</span>);
   font-weight: <span class="v">500</span>; font-style: <span class="v">normal</span>; font-display: <span class="v">swap</span>;
 }
 @font-face {
-  font-family: <span class="s">'Malinton'</span>;
-  src: url(<span class="s">'./malinton/MalintonTrialVersion-Bold.otf'</span>) format(<span class="s">'opentype'</span>);
+  font-family: <span class="s">'Urbanist'</span>;
+  src: url(<span class="s">'./fonts/otf/Urbanist-SemiBold.otf'</span>) format(<span class="s">'opentype'</span>);
+  font-weight: <span class="v">600</span>; font-style: <span class="v">normal</span>; font-display: <span class="v">swap</span>;
+}
+@font-face {
+  font-family: <span class="s">'Urbanist'</span>;
+  src: url(<span class="s">'./fonts/otf/Urbanist-Bold.otf'</span>) format(<span class="s">'opentype'</span>);
   font-weight: <span class="v">700</span>; font-style: <span class="v">normal</span>; font-display: <span class="v">swap</span>;
 }
 @font-face {
-  font-family: <span class="s">'Malinton'</span>;
-  src: url(<span class="s">'./malinton/MalintonTrialVersion-Black.otf'</span>) format(<span class="s">'opentype'</span>);
-  font-weight: <span class="v">900</span>; font-style: <span class="v">normal</span>; font-display: <span class="v">swap</span>;
+  font-family: <span class="s">'Urbanist'</span>;
+  src: url(<span class="s">'./fonts/otf/Urbanist-ExtraBold.otf'</span>) format(<span class="s">'opentype'</span>);
+  font-weight: <span class="v">800</span>; font-style: <span class="v">normal</span>; font-display: <span class="v">swap</span>;
 }
 
 :root {
@@ -1611,7 +1611,7 @@
   <span class="k">--color-border-accent</span>: <span class="v">rgba(245, 183, 0, 0.45)</span>;
 
   <span class="c">/* ── TYPOGRAPHY ─────────────────────── */</span>
-  <span class="k">--font-display</span>:        <span class="s">'Malinton'</span>, Georgia, serif;
+  <span class="k">--font-display</span>:        <span class="s">'Urbanist'</span>, -apple-system, BlinkMacSystemFont, sans-serif;
   <span class="k">--font-body</span>:           <span class="s">'Poppins'</span>, -apple-system, BlinkMacSystemFont, sans-serif;
   <span class="k">--text-xs</span>:    <span class="v">11px</span>;
   <span class="k">--text-sm</span>:    <span class="v">12px</span>;
@@ -1668,7 +1668,7 @@ h1, h2, h3 {
         <div class="qs-card">
           <div class="qs-num">01</div>
           <div class="qs-title">Fontes Locais &amp; Web</div>
-          <div class="qs-desc">Mantenha a pasta <code>malinton/</code> junto ao HTML para carregar <code>Malinton</code> (100 a 900) e use <code>Poppins</code> via Google Fonts para texto pequeno e interface.</div>
+          <div class="qs-desc">Mantenha a pasta <code>fonts/otf/</code> junto ao HTML para carregar <code>Urbanist</code> (ExtraBold 800 em headlines) e use <code>Poppins</code> via Google Fonts para texto pequeno e interface.</div>
         </div>
         <div class="qs-card">
           <div class="qs-num">02</div>
@@ -1683,7 +1683,7 @@ h1, h2, h3 {
         <div class="qs-card">
           <div class="qs-num">04</div>
           <div class="qs-title">Hierarquia Clara</div>
-          <div class="qs-desc">Reserve <code>Malinton</code> estritamente para títulos (24px+) e <code>Poppins</code> para textos de 11px a 16px, labels, botões e badges.</div>
+          <div class="qs-desc">Reserve <code>Urbanist ExtraBold (800)</code> estritamente para headlines e títulos (24px+) e <code>Poppins</code> para textos de 11px a 16px, labels, botões e badges.</div>
         </div>
       </div>
     </div>
