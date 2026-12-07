@@ -88,7 +88,7 @@
         'process.s7.text': '1 mês gratuito após a entrega. Depois, ajustes, backups e suporte têm custo sempre que forem necessários.',
 
         'perf.eyebrow': 'Desempenho',
-        'perf.h2': 'Desempenho: sites rápidos que não perdem visitantes.',
+        'perf.h2': 'Sites rápidos que não perdem visitantes.',
         'perf.lead': 'Quem chega ao seu site decide em segundos se continua. Se a página demora a carregar, a pessoa sai antes de conhecer a sua proposta.',
         'perf.b1': 'Carregar rápido no celular e no computador, mesmo com conexão instável.',
         'perf.b2': 'Otimizar imagens e arquivos, para nada pesar mais do que precisa.',
@@ -102,8 +102,8 @@
         'about.p2': 'Por isso me especializei em criação de sites. O que mais me motiva é unir design e estratégia para que quem visita entenda, em poucos segundos, o valor do seu trabalho.',
         'about.quote': 'Site bonito, sozinho, não vende. O que vende é a mensagem certa, para a pessoa certa, no momento certo.',
 
-        'cases.eyebrow': 'Estudos de caso',
-        'cases.h2': 'Estudos de caso de sites para negócios.',
+        'cases.eyebrow': 'Portfólio',
+        'cases.h2': 'Projetos em destaque',
 
         'faq.eyebrow': 'Perguntas frequentes',
         'faq.h2': 'Perguntas frequentes.',
@@ -131,7 +131,7 @@
       },
       html: {
         'hero.h1': 'Web designer para negócios: sites que apresentam o seu valor <strong><span class="accent-underline">e vendem.</span></strong>',
-        'deliver.h2': 'O que um web designer entrega do diagnóstico ao <span class="accent-word">site no ar.</span>',
+        'deliver.h2': 'Do diagnóstico ao <span class="accent-word">site no ar.</span>',
         'process.h2': 'Do contrato ao site no ar, <span class="process__title-muted">em até 7 dias.</span>'
       }
     },
@@ -218,7 +218,7 @@
         'process.s7.text': '1 free month after delivery. After that, adjustments, backups and support are charged whenever they are needed.',
 
         'perf.eyebrow': 'Performance',
-        'perf.h2': 'Performance: fast websites that do not lose visitors.',
+        'perf.h2': 'Fast websites that do not lose visitors.',
         'perf.lead': 'Visitors decide within seconds whether to stay. If a page loads slowly, people leave before they read your offer.',
         'perf.b1': 'Fast loading on mobile and desktop, even with an unstable connection.',
         'perf.b2': 'Optimized images and files, so nothing weighs more than it should.',
@@ -232,8 +232,8 @@
         'about.p2': 'That is why I specialized in building websites. What motivates me most is combining design and strategy so that visitors understand the value of your work in seconds.',
         'about.quote': 'A beautiful website on its own does not sell. What sells is the right message, for the right person, at the right moment.',
 
-        'cases.eyebrow': 'Case studies',
-        'cases.h2': 'Case studies of websites for businesses.',
+        'cases.eyebrow': 'Portfolio',
+        'cases.h2': 'Featured projects',
 
         'faq.eyebrow': 'Frequently asked questions',
         'faq.h2': 'Frequently asked questions.',
@@ -261,7 +261,7 @@
       },
       html: {
         'hero.h1': 'Web design for businesses: websites that show your value <strong><span class="accent-underline">and sell.</span></strong>',
-        'deliver.h2': 'What a web designer delivers, from diagnosis to a <span class="accent-word">live website.</span>',
+        'deliver.h2': 'From diagnosis to a <span class="accent-word">live website.</span>',
         'process.h2': 'From contract to live website, <span class="process__title-muted">in up to 7 days.</span>'
       }
     }
