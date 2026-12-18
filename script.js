@@ -32,6 +32,7 @@
 
         'tag.sales': 'Página de Vendas',
         'tag.booking': 'Sistema de Agendamento',
+        'tag.landing': 'Landing Page',
         'proj.oldfox': 'Old Fox Barbearia',
 
         'hero.subtitle': 'Diagnóstico, copy, design e site no ar, feitos para vender, não só para ficar bonitos.',
@@ -162,6 +163,7 @@
 
         'tag.sales': 'Sales Page',
         'tag.booking': 'Booking System',
+        'tag.landing': 'Landing Page',
         'proj.oldfox': 'Old Fox Barbershop',
 
         'hero.subtitle': 'Diagnosis, copy, design and launch, made to sell, not just to look good.',
